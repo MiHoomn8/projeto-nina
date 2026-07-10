@@ -1,0 +1,15 @@
+.container {
+  width: 100%;
+  max-width: 360px;
+  height: 97vh;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  overflow-y: auto;
+  margin: auto; 
+}

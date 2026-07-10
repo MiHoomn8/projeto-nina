@@ -1,0 +1,62 @@
+@charset "UTF-8";
+.logo {
+  width: 110px;
+  height: 110px;
+  background-color: #DA7092;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column; /* olhos em cima, boca embaixo */
+  justify-content: center;
+  align-items: center;
+}
+
+.eyes {
+  display: flex; /* coloca os olhos lado a lado */
+  gap: 20px;
+  margin-bottom: 10px; /* distância até a boca */
+}
+
+.eye-1,
+.eye-2 {
+  width: 12px;
+  height: 30px;
+  background-color: #FDC0CA;
+  border-radius: 2px;
+}
+
+.mouth {
+  width: 12px;
+  height: 10px;
+  background-color: #FDC0CA;
+  border-radius: 0px 0px 5px 5px;
+}
+
+.closed {
+  height: 3px;
+}
+
+.name h1 {
+  font-family: "Modak", system-ui;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 100px;
+  color: #DA7092;
+}
+
+.container {
+  width: 100%;
+  max-width: 360px;
+  height: 97vh;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  overflow-y: auto;
+  margin: auto;
+}
+
+/*# sourceMappingURL=style.css.map */
